@@ -788,3 +788,8 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .ads-card p strong { color: var(--blue-deep); }
 @media (max-width: 1100px) { .ads-grid-4 { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 900px) { .ads-grid-4 { grid-template-columns: 1fr; } }
+
+/* ===== Webform: drop beige, match funnel palette ===== */
+.ba-flow-clean .wf-gray { background: var(--surface); border: 1px dashed var(--line); color: var(--ink-faint); }
+.ba-flow-clean .ba-stat { background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); border-radius: 16px; padding: 20px 22px; }
+.ba-flow-clean .ba-stat-badge { background: var(--blue-pale); color: var(--blue-deep); }
