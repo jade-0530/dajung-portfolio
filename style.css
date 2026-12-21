@@ -24,7 +24,7 @@
   --font-display: 'Noto Sans KR', sans-serif;
   --font-body: 'Noto Sans KR', sans-serif;
 
-  --nav-width: 240px;
+  --nav-width: 280px;
   --content-max: 1280px;
   --neu-base: #FFFFFF;
   --neu-light: rgba(255,255,255,0.9);
@@ -828,3 +828,5 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .ads-num { font-family: var(--font-display); font-weight: 900; font-size: 30px; color: var(--blue-deep); line-height: 1.15; white-space: nowrap; }
 .ads-label { font-size: 15px; font-weight: 700; color: var(--ink); word-break: keep-all; }
 .ads-sub { font-size: 14px; color: var(--ink-faint); margin-top: 6px; padding-top: 10px; border-top: 1px solid var(--line); word-break: keep-all; }
+.sidenav-name { white-space: nowrap; }
+.sidenav-brand + *, .sidenav-role { white-space: nowrap; }
