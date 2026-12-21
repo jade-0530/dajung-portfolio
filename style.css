@@ -801,3 +801,30 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .flow-item { padding: 12px 0; display: flex; flex-direction: column; gap: 6px; }
 .flow-head { margin-bottom: 0; }
 .flow-chip { margin-top: 0; align-self: flex-start; background: none; padding: 0; color: var(--blue-deep); font-weight: 600; font-size: 14px; border-radius: 0; }
+
+/* ===== Campaign modal: clean ===== */
+.modal-panel-v2 { background: var(--surface); }
+.modal-panel-v2 .modal-icon-badge,
+.modal-panel-v2 .info-card > svg,
+.modal-panel-v2 .exec-card-head > svg,
+.modal-panel-v2 .takeaway-card > svg { display: none; }
+.modal-panel-v2 .modal-header-row { padding-bottom: 4px; }
+.modal-panel-v2 .modal-summary { font-size: 15.5px; color: var(--ink-soft); line-height: 1.6; margin: 8px 0 0; word-break: keep-all; }
+.modal-panel-v2 .info-grid { gap: 0 28px; padding-bottom: 20px; }
+.modal-panel-v2 .info-card { background: none; box-shadow: none; border-radius: 0; border-top: 1px solid var(--line); padding: 14px 0; }
+.modal-panel-v2 .info-card b { font-size: 12.5px; font-weight: 700; color: var(--ink-faint); letter-spacing: 0.03em; text-transform: uppercase; margin-bottom: 4px; }
+.modal-panel-v2 .info-card span { color: var(--ink); }
+.modal-panel-v2 .modal-tags { gap: 6px 16px; }
+.modal-panel-v2 .modal-tag { background: none; padding: 0; border-radius: 0; color: var(--ink-faint); }
+.modal-panel-v2 .kpi-highlight { background: var(--blue-pale); box-shadow: none; border-bottom: none; border-radius: 12px; }
+.modal-panel-v2 .exec-card, .modal-panel-v2 .exec-card-highlight { background: none; box-shadow: none; border: 1px solid var(--line); border-left: 1px solid var(--line); border-radius: 12px; }
+.modal-panel-v2 .exec-card-highlight p { color: var(--ink-soft); }
+.modal-panel-v2 .exec-card-head { margin-bottom: 6px; }
+.modal-panel-v2 .takeaway-card { background: var(--blue-pale); box-shadow: none; }
+.modal-panel-v2 .takeaway-card p { color: var(--blue-deep); }
+.modal-panel-v2 .modal-header-row { margin-bottom: 12px; }
+.ads-card-v2 { display: flex; flex-direction: column; gap: 4px; }
+.ads-card-v2 .ads-channel { margin-bottom: 6px; }
+.ads-num { font-family: var(--font-display); font-weight: 900; font-size: 30px; color: var(--blue-deep); line-height: 1.15; white-space: nowrap; }
+.ads-label { font-size: 15px; font-weight: 700; color: var(--ink); word-break: keep-all; }
+.ads-sub { font-size: 14px; color: var(--ink-faint); margin-top: 6px; padding-top: 10px; border-top: 1px solid var(--line); word-break: keep-all; }
