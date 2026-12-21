@@ -842,3 +842,17 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .wf-branch-tag { font-size: 12.5px; font-weight: 700; color: var(--ink-faint); text-align: right; }
 .wf-branch-tag-on { color: var(--blue-deep); }
 @media (max-width: 900px) { .wf-row-4 { grid-template-columns: 1fr; } }
+
+/* ===== Stronger outlines + unified palette ===== */
+.work-section { --line-strong: #D6DAE6; }
+.work-section .subblock { border-color: var(--line-strong); }
+.l2w-step, .l2w-action, .wf-box, .ba-flow-clean .ba-stat, .ads-card, .case-card, .flow-group, .stat-card { border-color: var(--line-strong) !important; }
+.ba-flow-clean .wf-gray { border-color: var(--line-strong); }
+.l2w-action-result { background: none; padding: 10px 0 0; border-top: 1px solid var(--line-strong); border-radius: 0; align-self: stretch; }
+.l2w-sales { background: var(--surface); border: 1px solid var(--line-strong); box-shadow: var(--shadow-sm); }
+.l2w-sales-num span { color: var(--ink-faint); }
+.case-chip { background: var(--surface); border: 1px solid var(--line-strong); color: var(--blue-deep); }
+.modal-panel-v2 .kpi-highlight { background: var(--surface); border: 1px solid var(--line-strong); }
+.modal-panel-v2 .takeaway-card { background: #EEF2FD; }
+.ba-flow-clean .ba-stat-badge { background: #EEF2FD; }
+.modal-panel-v2 .info-card, .ba-flow-divider, .ads-sub { border-color: var(--line-strong); }
