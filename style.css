@@ -131,8 +131,8 @@ a { color: inherit; }
 
 .kpi-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 28px; margin-bottom: 20px; box-shadow: var(--shadow-sm); }
 .kpi { display: flex; flex-direction: column; gap: 6px; }
-.kpi-number { font-family: var(--font-display); font-weight: 900; font-size: clamp(30px, 2.2vw, 40px); color: var(--coral-deep); }
-.kpi-label { font-size: 12px; color: var(--ink-faint); }
+.kpi-number { font-family: var(--font-display); font-weight: 900; font-size: clamp(30px, 2.2vw, 40px); color: var(--coral-deep);  white-space: nowrap; }
+.kpi-label { font-size: 12px; color: var(--ink-faint); word-break: keep-all; }
 
 .tool-strip { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
 .tool-badge { font-size: 12px; font-weight: 500; padding: 6px 12px; border-radius: 20px; background: var(--paper-alt); color: var(--ink-soft); border: 1px solid var(--line); }

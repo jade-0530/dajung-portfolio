@@ -95,7 +95,7 @@ if ('IntersectionObserver' in window) {
 }
 
 // KPI count-up
-const kpiNumbers = document.querySelectorAll('.kpi-number');
+const kpiNumbers = document.querySelectorAll('.kpi-number[data-target]');
 let kpiAnimated = false;
 function animateKpis() {
   if (kpiAnimated) return;
