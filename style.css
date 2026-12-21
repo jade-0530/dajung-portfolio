@@ -895,3 +895,26 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .seg-card-wide .seg-bar { flex: 1; }
 @media (max-width: 1100px) { .l2w-actions-4 { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 900px) { .l2w-actions-4 { grid-template-columns: 1fr; } .seg-card-wide .seg-bars { flex-direction: column; } }
+
+/* A/B result + budget mix */
+.abr-head, .abr-row { display: grid; grid-template-columns: 110px 1fr 1fr; gap: 10px; align-items: center; }
+.abr-h { font-size: 13.5px; font-weight: 700; color: var(--ink-soft); display: flex; align-items: center; gap: 8px; }
+.abr-h b { width: 24px; height: 24px; border-radius: 50%; background: var(--blue-deep); color: #fff; font-size: 11.5px; display: inline-flex; align-items: center; justify-content: center; }
+.abr-h-b b { background: #8FA6E8; }
+.abr-row { padding: 10px 0; border-top: 1px solid var(--line-strong, #D6DAE6); }
+.abr-lab { font-size: 14px; color: var(--ink-soft); font-weight: 600; }
+.abr-v { font-family: var(--font-display); font-weight: 900; font-size: 19px; color: var(--ink-faint); }
+.abr-win { color: var(--blue-deep); }
+.bm-card { margin-bottom: 16px; }
+.bm-row { display: grid; grid-template-columns: 170px 1fr 54px 1fr 54px; gap: 10px; align-items: center; }
+.bm-headrow { margin-bottom: -4px; }
+.bm-h { font-size: 12.5px; font-weight: 700; color: var(--ink-faint); }
+.bm-h-on { color: var(--blue-deep); }
+.bm-lab { font-size: 14px; color: var(--ink-soft); font-weight: 600; }
+.bm-bar { position: relative; height: 14px; background: #EEF2FD; border-radius: 4px; overflow: hidden; }
+.bm-fill { position: absolute; inset: 0 auto 0 0; background: var(--blue-deep); border-radius: 4px; }
+.bm-cur { background: #B9C2D6; }
+.bm-v { font-size: 13px; color: var(--ink-faint); text-align: right; white-space: nowrap; }
+.bm-v-on { color: var(--blue-deep); font-weight: 700; }
+@media (max-width: 900px) { .bm-row { grid-template-columns: 1fr 44px 1fr 44px; } .bm-row .bm-lab { grid-column: 1 / -1; } .bm-headrow span:first-child { display: none; } }
+.bm-lab { white-space: nowrap; }
