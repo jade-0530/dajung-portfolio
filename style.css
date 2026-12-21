@@ -716,3 +716,7 @@ span.flow-box-title { display: block; font-weight: 700; font-size: 16px; color: 
 .hero-title-sub.section-sub { margin: 0 0 28px; }
 .contact-section .section-title.section-head { color: #fff; }
 .contact-section .hero-title-sub.section-sub { background: none; -webkit-background-clip: initial; background-clip: initial; color: rgba(255,255,255,0.85); }
+
+/* ===== Soft highlight for key phrases ===== */
+mark.hl { background: linear-gradient(transparent 52%, rgba(30,79,224,0.16) 52%); color: inherit; padding: 0 2px; border-radius: 2px; }
+.contact-section mark.hl { background: linear-gradient(transparent 52%, rgba(255,255,255,0.25) 52%); }
