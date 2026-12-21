@@ -718,5 +718,37 @@ span.flow-box-title { display: block; font-weight: 700; font-size: 16px; color: 
 .contact-section .hero-title-sub.section-sub { background: none; -webkit-background-clip: initial; background-clip: initial; color: rgba(255,255,255,0.85); }
 
 /* ===== Soft highlight for key phrases ===== */
-mark.hl { background: linear-gradient(transparent 52%, rgba(30,79,224,0.16) 52%); color: inherit; padding: 0 2px; border-radius: 2px; }
+mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30,79,224,0.16) 52%); color: inherit; padding: 0 2px; border-radius: 2px; }
 .contact-section mark.hl { background: linear-gradient(transparent 52%, rgba(255,255,255,0.25) 52%); }
+
+/* ===== Lead-to-Won funnel ===== */
+.l2w-funnel { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr; align-items: stretch; gap: 0; margin: 8px 0 10px; }
+.l2w-step { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px 18px; text-align: center; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 6px; }
+.l2w-step-label { font-size: 14px; font-weight: 600; color: var(--ink-soft); }
+.l2w-step-num { font-family: var(--font-display); font-size: clamp(28px, 2.4vw, 38px); font-weight: 900; color: var(--ink); line-height: 1.1; }
+.l2w-step-delta { font-size: 15px; font-weight: 700; color: var(--blue-deep); }
+.l2w-step-delta.down { color: var(--ink-faint); }
+.l2w-step.win { background: var(--blue-deep); border-color: var(--blue-deep); }
+.l2w-step.win .l2w-step-label, .l2w-step.win .l2w-step-num, .l2w-step.win .l2w-step-delta { color: #fff; }
+.l2w-arrow { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 10px; min-width: 76px; }
+.l2w-arrow-rate { font-size: 15px; font-weight: 700; color: var(--blue-deep); }
+.l2w-arrow-line { font-size: 22px; color: var(--blue-deep); line-height: 1; }
+.l2w-arrow-cap { font-size: 12px; color: var(--ink-faint); }
+.l2w-caption { font-size: 13.5px; color: var(--ink-faint); margin: 0 0 28px; }
+.l2w-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+.l2w-action { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 8px; }
+.l2w-action-num { font-size: 13px; font-weight: 700; color: var(--blue-deep); }
+.l2w-action-title { font-family: var(--font-display); font-size: 17px; font-weight: 700; color: var(--ink); }
+.l2w-action-desc { font-size: 15px; color: var(--ink-soft); line-height: 1.55; word-break: keep-all; margin: 0; }
+.l2w-action-result { margin-top: auto; font-size: 14px; font-weight: 700; color: var(--blue-deep); background: var(--blue-pale); border-radius: 8px; padding: 6px 10px; align-self: flex-start; }
+.l2w-sales { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: var(--blue-pale); border-radius: 16px; padding: 22px 26px; }
+.l2w-sales-label { font-size: 16px; font-weight: 700; color: var(--ink); }
+.l2w-sales-sub { font-size: 13.5px; color: var(--ink-soft); margin-top: 4px; }
+.l2w-sales-num { font-family: var(--font-display); font-size: clamp(22px, 2vw, 30px); font-weight: 900; color: var(--blue-deep); white-space: nowrap; }
+@media (max-width: 900px) {
+  .l2w-funnel { grid-template-columns: 1fr; gap: 6px; }
+  .l2w-arrow { flex-direction: row; gap: 8px; padding: 4px 0; }
+  .l2w-arrow-line { transform: rotate(90deg); }
+  .l2w-actions { grid-template-columns: 1fr; }
+  .l2w-sales { flex-direction: column; align-items: flex-start; }
+}
