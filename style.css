@@ -856,3 +856,11 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .modal-panel-v2 .takeaway-card { background: #EEF2FD; }
 .ba-flow-clean .ba-stat-badge { background: #EEF2FD; }
 .modal-panel-v2 .info-card, .ba-flow-divider, .ads-sub { border-color: var(--line-strong); }
+/* Key Achievement as cards */
+.ka-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 22px; }
+.ka-cards .highlight-stat { background: var(--surface); border: 1px solid var(--line-strong, #D6DAE6); border-radius: 16px; padding: 22px 24px; box-shadow: var(--shadow-sm); border-left: 1px solid var(--line-strong, #D6DAE6); }
+.ka-cards .highlight-stat::before, .ka-cards .highlight-stat::after { display: none; }
+.ka-cards .highlight-stat-num { font-size: 30px; }
+.ka-cards .highlight-stat-label { color: var(--ink-soft); margin-top: 6px; }
+@media (max-width: 900px) { .ka-cards { grid-template-columns: 1fr; } }
+.subblock .stat-row { margin-bottom: 24px; }
