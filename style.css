@@ -752,3 +752,10 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
   .l2w-actions { grid-template-columns: 1fr; }
   .l2w-sales { flex-direction: column; align-items: flex-start; }
 }
+
+/* ===== Subblock separation ===== */
+.subblock + .subblock { border-top: 1px solid var(--line); padding-top: 64px; }
+.subblock-title { font-size: 23px; }
+.subblock-title::before { content: ""; display: inline-block; width: 5px; height: 1.05em; background: var(--blue-deep); border-radius: 3px; margin-right: 12px; flex-shrink: 0; }
+.subblock-desc { margin-top: -10px; }
+@media (max-width: 900px) { .subblock + .subblock { padding-top: 48px; } .subblock-title { font-size: 20px; } }
