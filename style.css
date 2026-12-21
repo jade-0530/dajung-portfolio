@@ -710,3 +710,9 @@ span.flow-box-title { display: block; font-weight: 700; font-size: 16px; color: 
   .zz-icon svg { width: 32px; height: 32px; }
   .zz-notch { display: none; }
 }
+
+/* ===== Section heads styled like the hero ===== */
+.section-title.section-head { font-family: var(--font-display); font-weight: 900; font-size: clamp(48px, 4.2vw, 72px); line-height: 1.05; margin: 0 0 16px; letter-spacing: -0.01em; }
+.hero-title-sub.section-sub { margin: 0 0 28px; }
+.contact-section .section-title.section-head { color: #fff; }
+.contact-section .hero-title-sub.section-sub { background: none; -webkit-background-clip: initial; background-clip: initial; color: rgba(255,255,255,0.85); }
