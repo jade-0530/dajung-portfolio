@@ -144,66 +144,12 @@
 <div class="subblock reveal">
 <h3 class="subblock-title">Webform – CRM Integration</h3>
 <p class="subblock-desc" data-en="Connected web forms to HubSpot and CRM so leads are collected and classified automatically. Designed the flow so leads are validated instantly on submission — valid leads are assigned to sales, and the rest are auto-closed. This prevented lead leakage while improving both response speed and conversion rate." data-i18n="">웹폼을 HubSpot 및 CRM과 연동해 리드가 자동으로 수집·분류되도록 구성했습니다. 유입 즉시 자동 검증을 거쳐 유효 리드만 영업팀에 배정되고, 나머지는 자동 종료 처리되도록 설계했습니다. 그 결과 리드 누락을 방지하고, 대응 속도와 전환율을 동시에 개선했습니다.</p>
-<div class="ba-flow">
-<div class="ba-flow-block">
-<span class="ba-flow-tag">BEFORE</span>
-<p class="ba-flow-desc" data-en="Volume-only lead management meant validation and response took time" data-i18n="">단순 유입 중심의 리드 관리로 검증·대응에 시간이 소요됨</p>
-<div class="flow-row-plain">
-<div class="flow-box flow-box-gray">WEB LEAD</div>
-<div class="flow-arrow"></div>
-<div class="flow-box flow-box-gray">SALESFORCE</div>
-<div class="flow-arrow"></div>
-<div class="flow-box flow-box-gray">QUALIFICATION</div>
-</div>
-</div>
+<div class="ba-flow ba-flow-clean">
+<div class="ba-flow-block"><span class="ba-flow-tag">BEFORE</span><p class="ba-flow-desc" data-en="Every lead went into the CRM and had to be checked one by one" data-i18n="">유입된 리드를 모두 CRM에 넣고, 담당자가 하나씩 확인해야 했습니다</p><div class="wf-row"><div class="wf-box wf-gray" data-en="Web Lead" data-i18n="">웹 리드</div><span class="wf-arrow">→</span><div class="wf-box wf-gray" data-en="Bulk CRM Entry" data-i18n="">CRM 일괄 등록</div><span class="wf-arrow">→</span><div class="wf-box wf-gray" data-en="Manual Qualification" data-i18n="">수동 검증</div></div></div>
 <div class="ba-flow-divider"></div>
-<div class="ba-flow-block ba-flow-block-after">
-<span class="ba-flow-tag ba-flow-tag-after">AFTER</span>
-<div class="flow-row-plain flow-row-branching">
-<div class="flow-col">
-<div class="flow-box flow-box-blue">WEB LEAD</div>
-<span class="flow-subnote" data-en="↳ Automatic email sent to the customer" data-i18n="">↳ 고객에게 자동 이메일 발송</span>
-</div>
-<div class="flow-arrow"></div>
-<div class="flow-box flow-box-blue">QUALIFICATION</div>
-<div class="flow-arrow"></div>
-<div class="flow-box flow-box-blue">Valid Lead</div>
-<div class="flow-arrow"></div>
-<div class="flow-branch">
-<div class="flow-branch-row">
-<span class="flow-branch-dot">YES</span>
-<div class="flow-branch-arrow"></div>
-<div class="flow-box flow-box-light">Assign Division</div>
-</div>
-<div class="flow-branch-row">
-<span class="flow-branch-dot flow-branch-dot-no">NO</span>
-<div class="flow-branch-arrow"></div>
-<div class="flow-box flow-box-light">Lead Close</div>
-</div>
-</div>
-</div>
-</div>
+<div class="ba-flow-block"><span class="ba-flow-tag ba-flow-tag-after">AFTER</span><p class="ba-flow-desc" data-en="Leads are validated on submission and only valid ones are assigned; customers get an automatic confirmation email" data-i18n="">제출 즉시 자동 검증해 유효 리드만 사업부에 배정합니다. 고객에게는 자동 확인 메일이 발송됩니다</p><div class="wf-row"><div class="wf-box" data-en="Web Lead" data-i18n="">웹 리드</div><span class="wf-arrow">→</span><div class="wf-box" data-en="Auto Qualification" data-i18n="">자동 검증</div><span class="wf-arrow">→</span><div class="wf-branch"><div class="wf-branch-row"><span class="wf-dot">YES</span><div class="wf-box wf-blue" data-en="Assign Division" data-i18n="">사업부 배정</div></div><div class="wf-branch-row"><span class="wf-dot wf-dot-no">NO</span><div class="wf-box wf-gray" data-en="Auto Close" data-i18n="">자동 종료</div></div></div></div></div>
 <div class="ba-flow-divider"></div>
-<div class="ba-stat-row">
-<div class="ba-stat">
-<span class="ba-stat-label">Response Time</span>
-<div class="ba-stat-compare">
-<span class="ba-stat-before" data-en="3 days" data-i18n="">3일</span>
-<span class="ba-stat-arrow">→</span>
-<span class="ba-stat-after" data-en="1 day" data-i18n="">1일</span>
-<span class="ba-stat-badge">67%↓</span>
-</div>
-</div>
-<div class="ba-stat">
-<span class="ba-stat-label">Lead Conversion</span>
-<div class="ba-stat-compare">
-<span class="ba-stat-before ba-stat-before-text" data-en="Unvalidated Inflow" data-i18n="">검증 없는 유입</span>
-<span class="ba-stat-arrow">→</span>
-<span class="ba-stat-after ba-stat-after-text" data-en="Auto Validation &amp; Branching" data-i18n="">자동 검증·분기</span>
-<span class="ba-stat-badge">45%↑</span>
-</div>
-</div>
-</div>
+<div class="ba-stat-row"><div class="ba-stat"><span class="ba-stat-label" data-en="Sales Response Time" data-i18n="">영업 대응 시간</span><div class="ba-stat-compare"><span class="ba-stat-before" data-en="3 days" data-i18n="">3일</span><span class="ba-stat-arrow">→</span><span class="ba-stat-after" data-en="1 day" data-i18n="">1일</span><span class="ba-stat-badge">67%↓</span></div></div><div class="ba-stat"><span class="ba-stat-label" data-en="Digital Lead → Opportunity Rate" data-i18n="">디지털 리드 → 영업기회 전환율</span><div class="ba-stat-compare"><span class="ba-stat-before">22%</span><span class="ba-stat-arrow">→</span><span class="ba-stat-after">45%</span><span class="ba-stat-badge" data-en="2x" data-i18n="">2배</span></div></div></div>
 </div>
 </div>
 <div class="subblock reveal">
@@ -379,7 +325,9 @@
 </div>
 <div class="subblock reveal">
 <h3 class="subblock-title">Paid Advertisement Overview</h3>
-<div class="ads-grid">
+<p class="subblock-desc" data-en="Judged by clicks alone, search ads could not show which keywords actually created leads. I regrouped keywords into product-based strategic groups, paused keywords that spent without converting, and moved budget to higher-converting groups. I also audited missing UTM tags so leads from paid ads could be measured separately. As a result, &lt;mark class=&quot;hl&quot;&gt;the paid-ads share of web leads rose from 8% in January to 25% in August&lt;/mark&gt;." data-i18n="">검색광고를 클릭 수로만 보면, 실제로 리드를 만드는 키워드가 무엇인지 알 수 없었습니다. 그래서 키워드를 제품군별 전략 그룹으로 다시 묶고, 비용만 쓰고 전환이 없는 키워드는 중단해 전환이 높은 그룹으로 예산을 옮겼습니다. 광고별 UTM 누락도 점검해 유료광고가 만든 리드를 따로 측정했습니다. 그 결과 <mark class="hl">웹 리드 중 유료광고 비중은 1월 8%에서 8월 25%까지</mark> 올랐습니다.</p>
+<div class="l2w-actions"><div class="l2w-action"><span class="l2w-action-num">01</span><span class="l2w-action-title" data-en="Structure keywords" data-i18n="">키워드 구조화</span><p class="l2w-action-desc" data-en="Expanded keywords from 98 to 276 in 16 groups in 2025, then rebuilt them into 5 product-based strategic groups with tailored creatives in 2026." data-i18n="">2025년 키워드를 98개에서 276개로 넓혀 16개 그룹으로 정리했고, 2026년에는 제품군별 5개 전략 그룹과 그룹별 광고 소재로 재편했습니다.</p></div><div class="l2w-action"><span class="l2w-action-num">02</span><span class="l2w-action-title" data-en="Cut waste" data-i18n="">저효율 정리</span><p class="l2w-action-desc" data-en="Paused about 10 keywords that spent without converting and reallocated budget to higher-converting groups." data-i18n="">클릭 비용만 쓰고 전환이 없는 키워드 약 10개를 중단하고, 전환이 높은 그룹으로 예산을 재배분했습니다.</p></div><div class="l2w-action"><span class="l2w-action-num">03</span><span class="l2w-action-title" data-en="Fix tracking" data-i18n="">추적 정비</span><p class="l2w-action-desc" data-en="Fixed campaigns missing UTM tags and began tracking paid-ad leads separately." data-i18n="">UTM이 빠진 캠페인을 찾아 보완하고, 유료광고에서 들어온 리드를 따로 집계하기 시작했습니다.</p></div></div>
+<div class="ads-grid ads-grid-4">
 <div class="ads-card">
 <span class="ads-channel">Naver</span>
 <p><span data-en="Share of Impressions Ranked in Top 14" data-i18n="">상위 14위 내 노출 비중 </span><strong data-en="85% Achieved" data-i18n="">85% 달성</strong></p>
@@ -395,7 +343,7 @@
 <p><span data-en="ROAS about" data-i18n="">ROAS 약 </span><strong data-en="25% Improvement" data-i18n="">25% 개선</strong></p>
 <p data-en="Average CPA Reduced 28%" data-i18n="">CPA 평균 28% 절감</p>
 </div>
-</div>
+<div class="ads-card"><span class="ads-channel" data-en="Lead contribution" data-i18n="">리드 기여</span><p><span data-en="Paid-ads share of web leads " data-i18n="">웹 리드 중 유료광고 비중 </span><strong>8% → 25%</strong></p><p data-en="Jan → Aug 2026 (Jan–Nov avg 14%)" data-i18n="">2026년 1월 → 8월 (1~11월 평균 14%)</p></div></div>
 </div>
 
 </div>
