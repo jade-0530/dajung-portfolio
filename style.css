@@ -760,3 +760,9 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .subblock-desc { margin-top: -10px; }
 @media (max-width: 900px) { .subblock + .subblock { padding-top: 48px; } .subblock-title { font-size: 20px; } }
 .case-grid-more { margin-top: 20px; }
+
+/* ===== Subblock panels ===== */
+.work-section .subblock { background: rgba(255,255,255,0.5); border: 1px solid var(--line); border-radius: 20px; padding: 40px 40px 44px; margin-bottom: 28px; }
+.work-section .subblock + .subblock { border-top: 1px solid var(--line); padding-top: 40px; }
+.work-section .subblock:last-child { margin-bottom: 0; }
+@media (max-width: 900px) { .work-section .subblock, .work-section .subblock + .subblock { padding: 28px 20px 32px; border-radius: 16px; } }
