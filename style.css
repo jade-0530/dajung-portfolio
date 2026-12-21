@@ -888,3 +888,10 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .kpi-strip { grid-template-columns: 0.8fr 1.1fr 1.2fr 0.8fr; gap: 20px 24px; }
 .kpi-number { font-size: clamp(24px, 1.9vw, 32px); }
 @media (max-width: 900px) { .kpi-strip { grid-template-columns: 1fr 1fr; } }
+.l2w-actions-4 { grid-template-columns: repeat(4, 1fr); }
+.seg-grid-1 { grid-template-columns: 1fr; }
+.seg-card-wide .seg-row { grid-template-columns: 120px 1fr; }
+.seg-card-wide .seg-bars { flex-direction: row; }
+.seg-card-wide .seg-bar { flex: 1; }
+@media (max-width: 1100px) { .l2w-actions-4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 900px) { .l2w-actions-4 { grid-template-columns: 1fr; } .seg-card-wide .seg-bars { flex-direction: column; } }
