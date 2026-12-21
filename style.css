@@ -679,3 +679,34 @@ span.flow-box-title { display: block; font-weight: 700; font-size: 16px; color: 
 .case-more { margin-top: auto; font-size: 14.5px; font-weight: 600; color: var(--blue-deep); }
 .case-sub { font-size: 16px; font-weight: 700; color: var(--ink); margin: 0 0 4px; }
 @media (max-width: 900px) { .case-grid { grid-template-columns: 1fr; } }
+
+/* ===== Zig-zag career timeline ===== */
+.zz-timeline { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); column-gap: 12px; margin-top: 8px; }
+.zz-line { position: absolute; left: 0; right: 0; top: 50%; height: 6px; margin-top: -3px; background: var(--blue-deep); border-radius: 3px; }
+.zz-item { position: relative; display: grid; grid-template-rows: 150px 0 150px; justify-items: center; text-align: center; }
+.zz-text { display: flex; flex-direction: column; gap: 6px; max-width: 220px; }
+.zz-date { font-size: 13.5px; font-weight: 700; color: var(--blue-deep); letter-spacing: 0.02em; }
+.zz-title { font-family: var(--font-display); font-size: 18px; font-weight: 700; color: var(--ink); line-height: 1.35; word-break: keep-all; }
+.zz-desc { font-size: 15px; color: var(--ink-soft); line-height: 1.5; word-break: keep-all; }
+.zz-icon { color: var(--blue-deep); display: inline-flex; }
+.zz-icon svg { width: 44px; height: 44px; }
+.zz-notch { width: 0; height: 0; position: relative; }
+.zz-notch::after { content: ""; position: absolute; left: -9px; border-left: 9px solid transparent; border-right: 9px solid transparent; }
+.zz-up .zz-text { grid-row: 1; align-self: end; padding-bottom: 26px; }
+.zz-up .zz-notch { grid-row: 2; }
+.zz-up .zz-notch::after { bottom: 2px; border-bottom: 10px solid var(--blue-deep); }
+.zz-up .zz-icon { grid-row: 3; align-self: start; padding-top: 30px; }
+.zz-down .zz-icon { grid-row: 1; align-self: end; padding-bottom: 30px; }
+.zz-down .zz-notch { grid-row: 2; }
+.zz-down .zz-notch::after { top: 2px; border-top: 10px solid var(--blue-deep); }
+.zz-down .zz-text { grid-row: 3; align-self: start; padding-top: 26px; }
+@media (max-width: 900px) {
+  .zz-timeline { display: flex; flex-direction: column; gap: 22px; padding-left: 22px; }
+  .zz-line { left: 5px; right: auto; top: 0; bottom: 0; width: 4px; height: auto; margin-top: 0; }
+  .zz-item { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: 14px; text-align: left; grid-column: auto !important; }
+  .zz-text { padding: 0 !important; align-items: flex-start; max-width: none; }
+  .zz-icon { padding: 0 !important; align-self: flex-start !important; margin-top: 2px; }
+  .zz-text { align-self: flex-start !important; }
+  .zz-icon svg { width: 32px; height: 32px; }
+  .zz-notch { display: none; }
+}
