@@ -793,3 +793,11 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .ba-flow-clean .wf-gray { background: var(--surface); border: 1px dashed var(--line); color: var(--ink-faint); }
 .ba-flow-clean .ba-stat { background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); border-radius: 16px; padding: 20px 22px; }
 .ba-flow-clean .ba-stat-badge { background: var(--blue-pale); color: var(--blue-deep); }
+
+/* ===== Flow groups: compact ===== */
+.flow-group-icon, .flow-group-goal, .flow-desc { display: none; }
+.flow-group { gap: 6px; padding: 22px 22px 14px; }
+.flow-group-title { font-size: 17px; }
+.flow-item { padding: 12px 0; display: flex; flex-direction: column; gap: 6px; }
+.flow-head { margin-bottom: 0; }
+.flow-chip { margin-top: 0; align-self: flex-start; background: none; padding: 0; color: var(--blue-deep); font-weight: 600; font-size: 14px; border-radius: 0; }
