@@ -1018,3 +1018,8 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .mini-bar-before { background: #8FA6E8; }
 .modal-trial { margin: 0 32px 28px; }
 @media (max-width: 900px) { .modal-trial { margin: 0 20px 24px; } }
+.struct-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; font-size: 13px; font-weight: 600; color: var(--blue-deep); }
+.struct-line span { background: #EEF2FD; border-radius: 20px; padding: 4px 12px; }
+.struct-line i { font-style: normal; color: var(--ink-faint); }
+.l2w-action-tag { font-size: 12px; font-weight: 600; color: var(--blue-deep); }
+.seg-rule { font-size: 13px; line-height: 1.6; color: var(--ink-soft); margin: 14px 0 0; padding-top: 12px; border-top: 1px dashed var(--line-strong); word-break: keep-all; }
