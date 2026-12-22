@@ -918,3 +918,11 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .bm-v-on { color: var(--blue-deep); font-weight: 700; }
 @media (max-width: 900px) { .bm-row { grid-template-columns: 1fr 44px 1fr 44px; } .bm-row .bm-lab { grid-column: 1 / -1; } .bm-headrow span:first-child { display: none; } }
 .bm-lab { white-space: nowrap; }
+
+/* ===== Sidebar sub-nav ===== */
+.nav-sub { list-style: none; margin: 2px 0 8px 18px; padding: 0 0 0 12px; border-left: 1px solid var(--line-strong, #D6DAE6); display: none; }
+.sidenav-list li:has(> .nav-link.active) > .nav-sub { display: block; }
+.nav-sub-link { display: block; font-size: 13px; color: var(--ink-faint); padding: 4px 0; text-decoration: none; line-height: 1.35; transition: color .2s; }
+.nav-sub-link:hover, .nav-sub-link.active { color: var(--blue-deep); font-weight: 600; }
+
+.subblock[id] { scroll-margin-top: 24px; }

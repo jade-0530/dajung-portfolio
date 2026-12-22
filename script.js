@@ -262,3 +262,19 @@ if (modalBackdrop) {
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') closeModal();
 });
+
+// Sub-nav highlight
+(() => {
+  const subLinks = document.querySelectorAll('.nav-sub-link');
+  if (!subLinks.length || !('IntersectionObserver' in window)) return;
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const id = e.target.id;
+        subLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + id));
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  subLinks.forEach(l => { const t = document.querySelector(l.getAttribute('href')); if (t) obs.observe(t); });
+  subLinks.forEach(l => l.addEventListener('click', () => { const sn = document.getElementById('sidenav'); if (sn) sn.classList.remove('open'); }));
+})();
