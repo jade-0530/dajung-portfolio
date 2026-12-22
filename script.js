@@ -278,3 +278,16 @@ document.addEventListener('keydown', (e) => {
   subLinks.forEach(l => { const t = document.querySelector(l.getAttribute('href')); if (t) obs.observe(t); });
   subLinks.forEach(l => l.addEventListener('click', () => { const sn = document.getElementById('sidenav'); if (sn) sn.classList.remove('open'); }));
 })();
+
+// Info tooltip: tap to toggle on touch devices
+document.querySelectorAll('.info-tip .info-btn').forEach(btn => {
+  btn.addEventListener('click', e => {
+    e.stopPropagation();
+    const tip = btn.closest('.info-tip');
+    const open = tip.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+});
+document.addEventListener('click', () => {
+  document.querySelectorAll('.info-tip.open').forEach(t => { t.classList.remove('open'); t.querySelector('.info-btn').setAttribute('aria-expanded', 'false'); });
+});
