@@ -971,3 +971,4 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .vf-title { font-weight: 700; font-size: 0.95rem; color: var(--ink); }
 .vf-text { font-size: 0.88rem; line-height: 1.6; color: var(--ink-soft); margin: 0; }
 @media (max-width: 900px) { .vf-grid { grid-template-columns: 1fr; } }
+@media (min-width: 901px) { .kpi-sub { display: block; } }
