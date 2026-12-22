@@ -950,3 +950,14 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .seg-insight strong { color: var(--blue-deep); }
 .l2w-step-prev { font-size: 12.5px; color: var(--ink-faint); margin-top: -2px; }
 .l2w-step.win .l2w-step-prev { color: rgba(255,255,255,0.75); }
+.lfl-row { border: 1px solid var(--line-strong, #D6DAE6); background: var(--surface); border-radius: 16px; padding: 18px 22px; margin: 4px 0 22px; display: flex; flex-direction: column; gap: 12px; box-shadow: var(--shadow-sm); }
+.lfl-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
+.lfl-title { font-weight: 700; font-size: 15px; color: var(--blue-deep); }
+.lfl-note { font-size: 13px; color: var(--ink-faint); }
+.lfl-items { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.lfl-item { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.lfl-lab { font-size: 13.5px; color: var(--ink-soft); font-weight: 600; }
+.lfl-val { font-family: var(--font-display); font-weight: 900; font-size: 20px; color: var(--ink); }
+.lfl-delta { font-size: 13.5px; font-weight: 700; color: var(--blue-deep); }
+.lfl-delta.down { color: var(--ink-faint); }
+@media (max-width: 900px) { .lfl-items { grid-template-columns: 1fr; } }
