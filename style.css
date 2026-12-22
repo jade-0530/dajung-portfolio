@@ -1016,3 +1016,5 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .modal-panel.modal-panel-v2 .modal-tag { background: var(--surface); border: 1px solid var(--line-strong); border-radius: 20px; padding: 5px 12px; font-size: 12.5px; color: var(--ink-soft); }
 .mini-bar-track { background: #EEF2FD; }
 .mini-bar-before { background: #8FA6E8; }
+.modal-trial { margin: 0 32px 28px; }
+@media (max-width: 900px) { .modal-trial { margin: 0 20px 24px; } }
