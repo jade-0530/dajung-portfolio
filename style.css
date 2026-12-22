@@ -995,3 +995,5 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .tool-group-label { padding-top: 6px; }
 .tool-group .tool-strip { gap: 6px; }
 .tool-group .tool-badge { font-size: 12.5px; padding: 4px 10px; }
+.l2w-sales-num { text-align: right; }
+.l2w-sales-share { display: block; font-size: 14px; font-weight: 500; color: var(--ink-faint); margin-top: 4px; }
