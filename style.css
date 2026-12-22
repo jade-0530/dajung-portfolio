@@ -1003,3 +1003,4 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .tool-badge:hover .tool-tip, .tool-badge:focus .tool-tip { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
 .stat-row:has(> .stat-card:nth-child(2):last-child) { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 900px) { .stat-row:has(> .stat-card:nth-child(2):last-child) { grid-template-columns: 1fr; } }
+.trial-text strong { font-weight: 500; color: var(--ink); }
