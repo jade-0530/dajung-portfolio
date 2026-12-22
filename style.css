@@ -961,3 +961,4 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .lfl-delta { font-size: 13.5px; font-weight: 700; color: var(--blue-deep); }
 .lfl-delta.down { color: var(--ink-faint); }
 @media (max-width: 900px) { .lfl-items { grid-template-columns: 1fr; } }
+.subblock-desc strong, .section-lede strong { color: var(--ink); font-weight: 700; }
