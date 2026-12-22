@@ -885,7 +885,7 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .ab-opt:nth-child(2) b { background: #8FA6E8; }
 .kpi-number { white-space: nowrap; }
 @media (max-width: 900px) { .seg-grid { grid-template-columns: 1fr; } }
-.kpi-strip { grid-template-columns: 0.8fr 1.1fr 1.2fr 0.8fr; gap: 20px 24px; }
+.kpi-strip { grid-template-columns: repeat(4, 1fr); gap: 20px 24px; }
 .kpi-number { font-size: clamp(24px, 1.9vw, 32px); }
 @media (max-width: 900px) { .kpi-strip { grid-template-columns: 1fr 1fr; } }
 .l2w-actions-4 { grid-template-columns: repeat(4, 1fr); }
