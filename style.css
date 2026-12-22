@@ -930,3 +930,5 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .trial-tag { flex-shrink: 0; font-size: 14px; font-weight: 700; color: #D93025; background: #FAD4D4; border-radius: 999px; padding: 4px 12px; line-height: 1.4; }
 .trial-text { margin: 0; font-size: 15px; color: var(--ink-soft); line-height: 1.6; word-break: keep-all; }
 @media (max-width: 900px) { .trial-strip { flex-direction: column; gap: 8px; } }
+.nav-sub, .nav-sub li { list-style: none !important; }
+.nav-sub-link, .nav-sub-link:hover, .nav-sub-link:visited { text-decoration: none !important; }
