@@ -1026,3 +1026,15 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .modal-panel.modal-panel-v2 .kpi-highlight-row { padding: 0 32px 24px; gap: 12px; }
 .modal-panel.modal-panel-v2 .kpi-highlight { background: var(--surface); border: 1px solid #D6DAE6; border-radius: 12px; padding: 18px 12px; }
 @media (max-width: 900px) { .modal-panel.modal-panel-v2 .kpi-highlight-row { padding: 0 20px 20px; } }
+/* Execution timeline */
+.modal-panel.modal-panel-v2 .exec-grid { display: block; position: relative; counter-reset: exec; padding-left: 34px; }
+.modal-panel.modal-panel-v2 .exec-grid::before { content: ""; position: absolute; left: 9px; top: 8px; bottom: 8px; width: 2px; background: #D6DAE6; }
+.modal-panel.modal-panel-v2 .exec-card { position: relative; counter-increment: exec; background: none; border: 0; border-radius: 0; box-shadow: none; padding: 0 0 22px; }
+.modal-panel.modal-panel-v2 .exec-card:last-child { padding-bottom: 0; }
+.modal-panel.modal-panel-v2 .exec-card::before { content: ""; position: absolute; left: -32px; top: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--surface); border: 3px solid var(--blue-deep); box-sizing: border-box; }
+.modal-panel.modal-panel-v2 .exec-card-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 4px; padding-bottom: 6px; border-bottom: 1px dashed #D6DAE6; }
+.modal-panel.modal-panel-v2 .exec-card-head::before { content: counter(exec, decimal-leading-zero); font-family: var(--font-display); font-size: 18px; font-weight: 800; color: var(--blue-deep); line-height: 1; }
+.modal-panel.modal-panel-v2 .exec-card-head > svg { display: none; }
+.modal-panel.modal-panel-v2 .exec-card-head b { font-size: 15px; color: var(--ink); text-transform: none; letter-spacing: 0; }
+.modal-panel.modal-panel-v2 .exec-card p { font-size: 14px; line-height: 1.6; color: var(--ink-soft); word-break: keep-all; }
+.modal-panel.modal-panel-v2 .exec-card-highlight p { color: var(--ink-soft); }
