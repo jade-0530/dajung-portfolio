@@ -1038,3 +1038,7 @@ mark.hl { font-weight: 700; background: linear-gradient(transparent 52%, rgba(30
 .modal-panel.modal-panel-v2 .exec-card-head b { font-size: 15px; color: var(--ink); text-transform: none; letter-spacing: 0; }
 .modal-panel.modal-panel-v2 .exec-card p { font-size: 14px; line-height: 1.6; color: var(--ink-soft); word-break: keep-all; }
 .modal-panel.modal-panel-v2 .exec-card-highlight p { color: var(--ink-soft); }
+.l2w-zone { grid-row: 1; display: flex; align-items: center; justify-content: center; margin-bottom: 10px; border-top: 3px solid; padding-top: 6px; font-size: 12.5px; font-weight: 700; }
+.l2w-zone-mkt { grid-column: 1 / 6; border-color: var(--blue-deep); color: var(--blue-deep); }
+.l2w-zone-sales { grid-column: 6 / 8; border-color: #B8BED0; color: var(--ink-faint); margin-left: 8px; }
+@media (max-width: 900px) { .l2w-zone { display: none; } }
