@@ -82,17 +82,17 @@ if ('IntersectionObserver' in window) {
 // Active nav link on scroll
 const sections = document.querySelectorAll('.section');
 const navLinks = document.querySelectorAll('.nav-link');
-if ('IntersectionObserver' in window) {
-  const navObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const id = entry.target.getAttribute('id');
-        navLinks.forEach(link => link.classList.toggle('active', link.dataset.section === id));
-      }
-    });
-  }, { rootMargin: '-40% 0px -50% 0px', threshold: 0 });
-  sections.forEach(section => navObserver.observe(section));
-}
+const updateActiveNav = () => {
+  // Contact band is short, so treat the page bottom as Contact
+  const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 8;
+  const line = window.innerHeight * 0.45;
+  let id = atBottom ? 'contact' : null;
+  if (!id) sections.forEach(s => { if (s.id && s.getBoundingClientRect().top <= line) id = s.id; });
+  if (id) navLinks.forEach(link => link.classList.toggle('active', link.dataset.section === id));
+};
+window.addEventListener('scroll', updateActiveNav, { passive: true });
+window.addEventListener('resize', updateActiveNav);
+updateActiveNav();
 
 // KPI count-up
 const kpiNumbers = document.querySelectorAll('.kpi-number[data-target]');
